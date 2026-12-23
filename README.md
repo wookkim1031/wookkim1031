@@ -11,6 +11,7 @@ I like hackathons, building things quickly, and writing down what failed as well
 - [Humanoid on the stairs](https://g1-on-the-stairs.vercel.app): my thesis work, with videos
 - [Physical AI Competition](https://wookkim1031.github.io/physical-ai-competition/): solo entry, rank 8
 - [Paving the Way](https://github.com/wookkim1031/paving-the-way): a robot arm that lays paving stones, built with a hackathon team
+- [Robot Pizza Cup](https://github.com/wookkim1031/robot-pizza-cup): a robot arm that puts cheese and pepperoni on a pizza, built with a hackathon team
 - [Unitree G1 setup notes](https://wookkim1031.github.io/g1-setup/): guides for beginners
 
 **Say hello:** [LinkedIn](https://www.linkedin.com/in/kiwook-johan-kim-872a87304)
